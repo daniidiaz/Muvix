@@ -1,0 +1,40 @@
+/* Reset básico (lo puedes dejar, pero realmente no es necesario aquí) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* FOOTER FIJO PERO SIN TAPAR CONTENIDO */
+footer {
+  position: static;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  background-color: rgba(50, 50, 50, 0.8);
+  color: #f0f0f0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 10px 20px;
+  font-size: 0.9rem;
+
+  backdrop-filter: blur(5px);
+
+  z-index: 1000;
+}
+
+/* 👇 CLAVE: esto evita que tape contenido */
+body {
+  padding-bottom: 70px; /* ajusta según la altura real del footer */
+}
+
+/* Ajuste de texto largo */
+.footer-left,
+.footer-right {
+  white-space: nowrap;
+}

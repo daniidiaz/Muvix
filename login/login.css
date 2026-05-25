@@ -1,0 +1,168 @@
+/* =============================
+   Reset y fondo
+   ============================= */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #0d1b3c; /* azul oscuro */
+}
+
+/* =============================
+   Contenedor principal centrado
+   ============================= */
+.login-container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column; /* logo arriba, formulario abajo */
+    justify-content: center;
+    align-items: center;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    margin-top: -10px;
+}
+
+.checkbox-group label {
+    font-size: 14px;
+    color: #0d1b3c;
+}
+
+
+
+/* =============================
+   Texto animado MUVIX
+   ============================= */
+.logo-text {
+    font-size: 48px;
+    font-weight: bold;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px; /* espacio entre logo y formulario */
+   
+}
+
+.logo-text span {
+    display: inline-block;
+    animation: colorChange 3s infinite, fadeIn 0.5s forwards;
+    opacity: 0;
+}
+
+/* Animación para que las letras aparezcan de una en una */
+.logo-text span:nth-child(1) { animation-delay: 0s, 0s; }
+.logo-text span:nth-child(2) { animation-delay: 0s, 0.2s; }
+.logo-text span:nth-child(3) { animation-delay: 0s, 0.4s; }
+.logo-text span:nth-child(4) { animation-delay: 0s, 0.6s; }
+.logo-text span:nth-child(5) { animation-delay: 0s, 0.8s; }
+
+/* Aparición de letras */
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+/* Cambio de color cíclico */
+@keyframes colorChange {
+    0% { color: #ff4949; }
+    25% { color: #00bfff; }
+    50% { color: #ffcd00; }
+    75% { color: #00ff8c; }
+    100% { color: #ff4949; }
+}
+
+/* =============================
+   Caja del login
+   ============================= */
+.login-box {
+    background: white;
+    padding: 40px 30px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Título */
+.login-box h2 {
+    margin-bottom: 25px;
+    color: #0d1b3c;
+}
+
+/* =============================
+   Inputs
+   ============================= */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #0d1b3c;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+    box-sizing: border-box;
+}
+
+.input-group input:focus {
+    border-color: #00bfff;
+    box-shadow: 0 0 4px rgba(0,191,255,0.7);
+    outline: none;
+}
+
+/* =============================
+   Botón
+   ============================= */
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff4949;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-login:hover {
+    background-color: #e03e3e;
+}
+
+/* =============================
+   Texto inferior
+   ============================= */
+.register-text {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #0d1b3c;
+    text-align: center;
+}
+
+.register-text a {
+    color: #00bfff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}

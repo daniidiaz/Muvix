@@ -1,0 +1,212 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #f1f5f9;
+    padding: 40px 30px;
+}
+
+/* ================= TITULOS ================= */
+h1 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+/* ================= GRID ADMIN ================= */
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto 40px auto;
+}
+
+.admin-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 130px;
+    background: #1e293b;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #f8fafc;
+    font-size: 20px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    border: 1px solid transparent;
+}
+
+.admin-card:hover {
+    background: #2563eb;
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+    border-color: #3b82f6;
+}
+
+/* ================= BOTONERA ================= */
+.botonera {
+    margin-bottom: 30px;
+}
+
+.botonera a {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #1e293b;
+    color: #f8fafc;
+    text-decoration: none;
+    margin-right: 12px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.2s ease;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+.botonera a:hover {
+    background: #2563eb;
+    transform: translateY(-3px);
+}
+
+/* ================= FORMULARIO ================= */
+form {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+form div {
+    margin-bottom: 18px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #cbd5e1;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="date"],
+form input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: #f1f5f9;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59,130,246,0.25);
+}
+
+form button {
+    margin-top: 10px;
+    padding: 12px 22px;
+    background: #2563eb;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+form button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* ================= TABLA ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1e293b;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+th {
+    background: #111827;
+    padding: 14px;
+    text-align: left;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #94a3b8;
+}
+
+td {
+    padding: 12px;
+    border-top: 1px solid #334155;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+tr:hover {
+    background: #334155;
+}
+
+/* ================= IMÁGENES TABLA (ARREGLADO) ================= */
+td img {
+    width: 80px;        /* mismo ancho */
+    height: 110px;      /* misma altura */
+    object-fit: cover;  /* recorta sin deformar */
+    border-radius: 6px;
+    display: block;
+}
+
+/* ================= ACCIONES ================= */
+td a {
+    text-decoration: none;
+    font-size: 18px;
+    margin-right: 10px;
+    transition: 0.2s ease;
+}
+
+td a:hover {
+    transform: scale(1.2);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+
+    body {
+        padding: 20px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    td img {
+        width: 60px;
+        height: 85px;
+    }
+}

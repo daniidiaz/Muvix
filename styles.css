@@ -1,0 +1,150 @@
+/* ===============================
+   CONTENEDOR GENERAL DEL LISTADO
+   =============================== */
+.contenedor-listado {
+    width: 90%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+    padding-bottom: 40px;
+    justify-items: center;      /* <-- CENTRA LAS TARJETAS */
+}
+
+/* ===============================
+   TARJETA GENERAL
+   =============================== */
+.card {
+    background: #121212;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+    width: 200px;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.55);
+}
+
+/* ===============================
+   PORTADA / IMAGEN
+   =============================== */
+.card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+}
+
+/* ===============================
+   TÍTULO
+   =============================== */
+.card h3 {
+    margin: 12px 0 5px;
+    font-size: 18px;
+    color: white;
+    font-weight: 600;
+}
+
+/* ===============================
+   TEXTO SECUNDARIO
+   =============================== */
+.card p {
+    margin-bottom: 15px;
+    color: #bbbbbb;
+    font-size: 14px;
+}
+
+/* ===============================
+   TÍTULOS (H1)
+   =============================== */
+h1 {
+    color: black;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* ===============================
+   BUSCADOR MEJORADO
+   =============================== */
+
+/* Título búsqueda */
+.titulo-busqueda {
+    text-align: center;
+    margin-top: 30px;
+    color: black;
+    font-size: 28px;
+}
+
+.titulo-busqueda span {
+    color: #00bfff;
+}
+
+/* Filtros */
+.filtros {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.filtros a {
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: #e0e0e0;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.filtros a:hover {
+    background: #cfcfcf;
+}
+
+/* Filtro activo */
+.filtros a.activo {
+    background: #00bfff;
+    color: white;
+    font-weight: bold;
+}
+
+/* Sin resultados */
+.sin-resultados {
+    text-align: center;
+    width: 100%;
+    font-size: 18px;
+    color: #777;
+    margin-top: 40px;
+}
+
+.paginacion {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.paginacion a {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 14px;
+    background: #1e1e1e;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.paginacion a:hover {
+    background: #444;
+}
+
+.paginacion a.activo {
+    background: red;
+    font-weight: bold;
+}

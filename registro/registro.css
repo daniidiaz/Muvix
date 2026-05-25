@@ -1,0 +1,196 @@
+/* =============================
+   Reset y fondo
+   ============================= */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #0d1b3c;
+}
+
+/* =============================
+   Contenedor
+   ============================= */
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =============================
+   Logo MOVIX animado
+   ============================= */
+.logo-text {
+    font-size: 48px;
+    font-weight: bold;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.logo-text span {
+    display: inline-block;
+    animation: colorChange 3s infinite, fadeIn 0.5s forwards;
+    opacity: 0;
+}
+
+.logo-text span:nth-child(1) { animation-delay: 0s, 0s; }
+.logo-text span:nth-child(2) { animation-delay: 0s, 0.2s; }
+.logo-text span:nth-child(3) { animation-delay: 0s, 0.4s; }
+.logo-text span:nth-child(4) { animation-delay: 0s, 0.6s; }
+.logo-text span:nth-child(5) { animation-delay: 0s, 0.8s; }
+
+@keyframes fadeIn { to { opacity: 1; } }
+
+@keyframes colorChange {
+    0% { color: #ff4949; }
+    25% { color: #00bfff; }
+    50% { color: #ffcd00; }
+    75% { color: #00ff8c; }
+    100% { color: #ff4949; }
+}
+
+/* =============================
+   Caja del registro
+   ============================= */
+.register-box {
+    background: white;
+    padding: 40px 35px;
+    width: 600px;                 /* Más ancho */
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+    box-sizing: border-box;
+}
+
+.register-box h2 {
+    text-align: center;
+    color: #0d1b3c;
+    margin-bottom: 25px;
+}
+
+/* =============================
+   Contenedor grid 2 columnas
+   ============================= */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;       /* separación entre columnas */
+}
+
+/* Inputs sueltos (como fecha de nacimiento) */
+.full-width {
+    grid-column: span 2;
+}
+
+/* =============================
+   Inputs
+   ============================= */
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #0d1b3c;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #00bfff;
+    box-shadow: 0 0 4px rgba(0,191,255,0.7);
+    outline: none;
+}
+
+/* =============================
+   Botón
+   ============================= */
+.btn-register {
+    margin-top: 15px;
+    width: 100%;
+    padding: 14px;
+    background-color: #ff4949;
+    border: none;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-register:hover {
+    background-color: #e03e3e;
+}
+
+/* =============================
+   Texto inferior
+   ============================= */
+.login-text {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.login-text a {
+    color: #00bfff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+/* =============================
+   RESPONSIVE
+   Cuando la pantalla sea estrecha → 1 columna
+   ============================= */
+@media (max-width: 680px) {
+
+    .register-box {
+        width: 90%;
+        padding: 30px 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;   /* solo una columna */
+    }
+
+    .full-width {
+        grid-column: span 1;
+    }
+
+    .logo-text {
+        font-size: 38px;
+    }
+}
+
+
+/* Asterisco rojo */
+.required {
+    color: red;
+    font-weight: bold;
+}
+
+/* Aviso de campos obligatorios */
+.required-note {
+    font-size: 12px;
+    color: #444;
+    text-align: left;
+    margin-bottom: 15px;
+}

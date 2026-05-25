@@ -1,0 +1,348 @@
+/* CONTENEDOR GENERAL */
+.detalle-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.12);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* ANIMACIÓN DE ENTRADA */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* SECCIÓN SUPERIOR: PORTADA + INFO */
+.detalle-top {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* PORTADA */
+.detalle-portada {
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* EFECTO HOVER DE LA PORTADA */
+.detalle-portada:hover {
+    transform: scale(1.04);
+    box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* TEXTO Y DETALLES */
+.detalle-info {
+    flex: 1;
+}
+
+/* TITULO */
+.detalle-info h1 {
+    margin-top: 0;
+    color: #0a1a3a;
+    font-size: 32px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    border-left: 4px solid #0059ff;
+    padding-left: 10px;
+}
+
+/* PARRAFOS */
+.detalle-info p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+/* TRAILER - CENTRADO Y BONITO */
+.detalle-trailer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+/* IFRAME DEL TRAILER */
+.detalle-trailer iframe {
+    width: 80%;
+    height: 420px;
+    border-radius: 14px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* HOVER DEL TRAILER */
+.detalle-trailer iframe:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .detalle-top {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .detalle-info h1 {
+        border: none;
+        padding-left: 0;
+    }
+
+    .detalle-portada {
+        width: 70%;
+    }
+
+    .detalle-trailer iframe {
+        width: 100%;
+    }
+}
+/* ===============================
+   ACTORES (REPARTO)
+   =============================== */
+.actores-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+/* Scroll bonito */
+.actores-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.actores-container::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 10px;
+}
+
+/* ===============================
+   TARJETA ACTOR
+   =============================== */
+.actor-card {
+    min-width: 140px;
+    background: #121212;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.actor-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+}
+
+/* FOTO */
+.actor-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+/* NOMBRE */
+.actor-card h4 {
+    margin: 8px 0 4px;
+    font-size: 14px;
+    color: white;
+    font-weight: 600;
+}
+
+/* PERSONAJE */
+.actor-card p {
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+.actores-container {
+    scroll-behavior: smooth;
+}
+
+.resenas{
+    margin-top:60px;
+}
+
+.form-resena textarea{
+    width:100%;
+    height:120px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#222;
+    color:white;
+    resize:none;
+}
+
+.form-resena button{
+    margin-top:15px;
+    padding:12px 30px;
+    background:#e50914;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.form-resena button:hover{
+    background:#ff2d2d;
+}
+
+.resena-card{
+    background:#1f1f1f;
+    padding:20px;
+    margin-top:20px;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,.4);
+    color:white;
+}
+
+.resena-card h4{
+    color:#e50914;
+    margin-bottom:10px;
+}
+
+/* ===============================
+   RESEÑAS
+   =============================== */
+
+.resenas{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    padding:30px;
+    background:#ffffff;
+    border-radius:16px;
+    box-shadow:0px 10px 25px rgba(0,0,0,.12);
+    animation:fadeIn .8s ease;
+}
+
+/* TITULO RESEÑAS */
+.resenas h2{
+    font-size:28px;
+    color:#0a1a3a;
+    border-left:4px solid #e50914;
+    padding-left:12px;
+    margin-bottom:25px;
+}
+
+/* FORMULARIO */
+.form-resena{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-bottom:35px;
+}
+
+/* CAJA TEXTO */
+.form-resena textarea{
+    width:100%;
+    min-height:130px;
+    padding:18px;
+    border:none;
+    border-radius:14px;
+    background:#f3f4f7;
+    color:#333;
+    resize:none;
+    font-size:15px;
+    transition:.3s;
+    box-sizing:border-box;
+}
+
+/* EFECTO AL ESCRIBIR */
+.form-resena textarea:focus{
+    outline:none;
+    background:white;
+    box-shadow:0 0 0 2px #e50914;
+}
+
+/* BOTON */
+.form-resena button{
+    width:220px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(
+        45deg,
+        #e50914,
+        #ff4b55
+    );
+    color:white;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+/* HOVER BOTON */
+.form-resena button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(229,9,20,.35);
+}
+
+/* TARJETA RESEÑA */
+.resena-card{
+    background:#f7f8fa;
+    padding:22px;
+    margin-top:20px;
+    border-radius:14px;
+    border-left:5px solid #e50914;
+    transition:.3s;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+/* EFECTO HOVER */
+.resena-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+}
+
+/* NOMBRE */
+.resena-card h4{
+    color:#0a1a3a;
+    margin-bottom:8px;
+    font-size:18px;
+}
+
+/* TEXTO */
+.resena-card p{
+    color:#555;
+    line-height:1.7;
+    margin-bottom:10px;
+}
+
+/* FECHA */
+.resena-card small{
+    color:#888;
+    font-size:12px;
+}
+
+/* SCROLL TEXTAREA */
+.form-resena textarea::-webkit-scrollbar{
+    width:8px;
+}
+
+.form-resena textarea::-webkit-scrollbar-thumb{
+    background:#e50914;
+    border-radius:10px;
+}
+
+/* MOVIL */
+@media(max-width:768px){
+
+    .resenas{
+        padding:20px;
+    }
+
+    .form-resena button{
+        width:100%;
+    }
+
+}
